@@ -1,0 +1,13 @@
+{
+  "name": "gridcraft",
+  "version": "0.2.4-dev.20261227.1",
+  "description": "预算、对账、清洗、销售汇总与公式审计：单位和来源保留，公式随时可重算。",
+  "mcpServers": {
+    "gridcraft-editor": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/ui/bootstrap.mjs"
+      ]
+    }
+  }
+}

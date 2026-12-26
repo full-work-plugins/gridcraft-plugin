@@ -1,6 +1,6 @@
 {
   "name": "gridcraft",
-  "version": "0.1.0-dev.20261111.1",
+  "version": "0.2.4-dev.20261227.1",
   "description": "预算、对账、清洗、销售汇总与公式审计：单位和来源保留，公式随时可重算。",
   "license": "Apache-2.0",
   "skills": "./skills/",
@@ -39,5 +39,9 @@
       }
     ]
   },
-  "commands": "commands"
+  "commands": "commands",
+  "description_i18n": {
+    "en": "GridCraft spreadsheets in a ZCode panel, with workspace file opening and host-mediated exports.",
+    "zh-CN": "在 ZCode 面板中使用 GridCraft 进行电子表格，支持打开工作区文件和通过宿主保存导出。"
+  }
 }

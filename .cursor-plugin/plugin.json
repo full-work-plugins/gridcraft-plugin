@@ -1,0 +1,21 @@
+{
+  "name": "gridcraft",
+  "version": "0.2.4-dev.20261227.1",
+  "description": "预算、对账、清洗、销售汇总与公式审计：单位和来源保留，公式随时可重算。",
+  "author": {
+    "name": "PartMe.AI",
+    "url": "https://github.com/full-work-plugins"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/full-work-plugins/gridcraft-plugin",
+  "logo": "assets/official-logo.png",
+  "skills": "./skills/",
+  "mcpServers": {
+    "gridcraft-editor": {
+      "command": "node",
+      "args": [
+        "${CURSOR_PLUGIN_ROOT}/ui/bootstrap.mjs"
+      ]
+    }
+  }
+}

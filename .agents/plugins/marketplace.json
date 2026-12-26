@@ -5,23 +5,23 @@
       "name": "gridcraft",
       "source": {
         "source": "url",
-        "url": "https://github.com/full-aigc-plugins/gridcraft-plugin.git",
-        "ref": "v0.1.0-dev.20261111.1"
+        "url": "https://github.com/full-work-plugins/gridcraft-plugin.git",
+        "ref": "v0.2.4-dev.20261227.1"
       },
       "interface": {
-        "logo": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/gridcraft-plugin@v0.1.0-dev.20261111.1/assets/official-logo.png",
+        "logo": "https://cdn.jsdelivr.net/gh/full-work-plugins/gridcraft-plugin@v0.2.4-dev.20261227.1/assets/official-logo.png",
         "displayName": "GridCraft（电子表格）",
         "shortDescription": "Budgets, reconciliation, cleanup and summaries with live formulas"
       },
-      "version": "0.1.0-dev.20261111.1",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/gridcraft-plugin@v0.1.0-dev.20261111.1/assets/official-logo.png",
+      "version": "0.2.4-dev.20261227.1",
+      "icon": "https://cdn.jsdelivr.net/gh/full-work-plugins/gridcraft-plugin@v0.2.4-dev.20261227.1/assets/official-logo.png",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
       "category": "Productivity",
       "description": "Budgets, reconciliation, table cleanup, sales summaries and formula audits. Values keep their units and sources, and formulas stay recalculable.",
-      "line": "full-aigc",
+      "line": "full-work",
       "componentTypes": [
         "ui"
       ]
