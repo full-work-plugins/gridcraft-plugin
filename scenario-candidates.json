@@ -4,47 +4,47 @@
   "skills": [
     {
       "name": "gridcraft-editor",
-      "sha256": "da361446b53e1c72d44fece99a0627bb3d381525cfe349ad79f39bab7bab77b2"
+      "sha256": "8c24fa34f1ae42ef7e8b9c851b9432ed75af18f6afedffd269fd4aaa2dea6325"
     },
     {
       "name": "gridcraft-clean-table",
-      "sha256": "732270ef8af8a2c1f089d94221771f2d5497c970b39f984bae1d50e3e3bc0f6f"
+      "sha256": "15cbf100ad14be23510fc3dcbade97f6bf932d12e0a692780215fc30108eed53"
     },
     {
       "name": "gridcraft-sales-summary",
-      "sha256": "9ce454c0c5afa6ef7fd96addd128573ad0cc11ec89d9f0b254a50fb73a92b314"
+      "sha256": "e0001145aa3ba28d0347c7b9ae61e4ca22195430809c5548ddcb9167bec8945a"
     },
     {
       "name": "gridcraft-budget-tracker",
-      "sha256": "76d113d17132c97adcbb92a429845a84a53596347e5e89cd7a8e9ec6feef4d8d"
+      "sha256": "c6ace0ac16f7880d881c67f254ee8e49b97db70105de68fbc8a0f7f602adb62b"
     },
     {
       "name": "gridcraft-reconcile-data",
-      "sha256": "361c04ce2bd6e298db6a2a13266b0a2c75354fc1235dd65e9a96be89d9096a63"
+      "sha256": "ad5ed5d5649f4da793c1bf74a68bfbd3977a380ef58e20582b807e601995e6a7"
     },
     {
       "name": "gridcraft-formula-audit",
-      "sha256": "02a5d53c0a60480131e3aad2930a9f83886a270c993a32fa21d9366c897afcd0"
+      "sha256": "73e38094b305bf95bf6c9e19b7966246747d5ae5b29134ab175d4664571e2f88"
     },
     {
       "name": "gridcraft-dashboard",
-      "sha256": "a424c76ba6e5a474d643f1411e183e34caed22c7ebd8c6badec944b95cdb3b44"
+      "sha256": "614e3e8574e86bb3e55546157cd7a72a1b45b25f2ceeb2b1d969a2d1649d7422"
     },
     {
       "name": "gridcraft-scenario-playbooks",
-      "sha256": "9c850a68dd2bf223f17124e1e072832e5f09212c4c619fc9f33be88cba6c63a4"
+      "sha256": "19cd9a3c8c0925202af9ea1dbc2e0f94c0851e6cf5d6d5e220a123aea1f0be2b"
     },
     {
       "name": "gridcraft-shift-timesheet",
-      "sha256": "73f4b28ec6ec801453d1ff40b9401352e18e567c5bf64a67938c6d5396987f9d"
+      "sha256": "b2a9133ed2c2ca1e3500267028c229f29ee2107d155cd407f9d28d3a491774c4"
     },
     {
       "name": "gridcraft-fixed-payment",
-      "sha256": "5783197344d721bd2a348358e51315fc672087c3a50d1a95d42944b414448b87"
+      "sha256": "0f9dceec1ba84574ce934d445300ffa1283d662bc256097f5328e5fe0c68f7a2"
     },
     {
       "name": "gridcraft-month-calendar",
-      "sha256": "8e5a290fa5342aeaa0880e3d7404e96597f7762b561e2df07b5d60eca513287e"
+      "sha256": "36e1d9ad64cfa2635a1f6767a57e58143e5e4287a22b95204346607b1954cd9a"
     }
   ]
 }
